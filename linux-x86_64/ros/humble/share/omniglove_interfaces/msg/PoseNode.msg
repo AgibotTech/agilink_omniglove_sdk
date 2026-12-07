@@ -1,2 +1,0 @@
-PoseEmf emf
-PoseImu imu
