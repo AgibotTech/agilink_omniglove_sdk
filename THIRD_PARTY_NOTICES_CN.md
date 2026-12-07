@@ -33,7 +33,7 @@ Linux 包将 libusb 作为独立、可替换的共享库分发，不覆盖系统
 LGPL-2.1-or-later 的条款研究、修改、调试或替换该库。
 
 与发行二进制精确对应的完整固定源码位于
-[`sources/libusb-bea6567b63796ab27c1c33257d230284fb2d8316.tar.gz`](sources/libusb-bea6567b63796ab27c1c33257d230284fb2d8316.tar.gz)。
+[`sources/libusb-bea6567b63796ab27c1c33257d230284fb2d8316.tar.gz`](https://github.com/AgibotTech/agilink_omniglove_sdk/releases/tag/v1.0.1)。
 Linux 重建和替换步骤见对应架构目录下的
 `linux-<arch>/docs/cn/LIBUSB_REBUILD.md`。
 
@@ -41,5 +41,5 @@ Windows 包同样提供独立、可替换的 `libusb-1.0.dll`，与 Linux 包共
 许可证。
 
 Android 在 AAR 内为每个 ABI 分发独立可替换的 `libusb-1.0.so`，共用同一对应源码归档。
-重建和替换见 [Android libusb 说明](android/docs/cn/LIBUSB_REBUILD.md)。允许按 LGPL
+重建和替换见 [Android libusb 说明](https://github.com/AgibotTech/agilink_omniglove_sdk/blob/v1.0.1/android/docs/cn/LIBUSB_REBUILD.md)。允许按 LGPL
 修改 libusb，并为调试这些修改进行逆向工程。
