@@ -32,7 +32,7 @@ overwriting system libusb. Recipients may study, modify, debug, or replace it
 under LGPL-2.1-or-later.
 
 Complete source exactly corresponding to the binary is in
-[`sources/libusb-bea6567b63796ab27c1c33257d230284fb2d8316.tar.gz`](sources/libusb-bea6567b63796ab27c1c33257d230284fb2d8316.tar.gz).
+[`sources/libusb-bea6567b63796ab27c1c33257d230284fb2d8316.tar.gz`](https://github.com/AgibotTech/agilink_omniglove_sdk/releases/tag/v1.0.1).
 Linux rebuild and replacement steps are in
 `linux-<arch>/docs/en/LIBUSB_REBUILD.md`.
 
@@ -44,5 +44,5 @@ and license. See `macos-<arch>/docs/en/LIBUSB_REBUILD.md` in the platform packag
 
 Android distributes a separate replaceable `libusb-1.0.so` for each ABI in the
 AAR, using the same corresponding source archive. See
-[Android rebuild and replacement](android/docs/en/LIBUSB_REBUILD.md). Modification
+[Android rebuild and replacement](https://github.com/AgibotTech/agilink_omniglove_sdk/blob/v1.0.1/android/docs/en/LIBUSB_REBUILD.md). Modification
 and reverse engineering for debugging changes to libusb are permitted under the LGPL.
